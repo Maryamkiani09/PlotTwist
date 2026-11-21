@@ -1,0 +1,652 @@
+franchise,character_1,character_2,weight
+Lord of the Rings,A RAG OR N,ARAGORN,1
+Lord of the Rings,A RAG OR N,ELROND,1
+Lord of the Rings,A RAG OR N,THEODEN,1
+Lord of the Rings,A RW EN,ARWEN,1
+Lord of the Rings,A RW EN,ELROND,1
+Lord of the Rings,ARAGORN,ARWEN,6
+Lord of the Rings,ARAGORN,BEREG,1
+Lord of the Rings,ARAGORN,BOROMIR,10
+Lord of the Rings,ARAGORN,CROWD,1
+Lord of the Rings,ARAGORN,DUNLAND MAN,1
+Lord of the Rings,ARAGORN,ELROND,4
+Lord of the Rings,ARAGORN,EOMER,2
+Lord of the Rings,ARAGORN,EOWYN,3
+Lord of the Rings,ARAGORN,FARAMIR,1
+Lord of the Rings,ARAGORN,FREDA,2
+Lord of the Rings,ARAGORN,FRODO,16
+Lord of the Rings,ARAGORN,GALADRIEL,1
+Lord of the Rings,ARAGORN,GAMLING,7
+Lord of the Rings,ARAGORN,GANDALF,18
+Lord of the Rings,ARAGORN,GIMLI,29
+Lord of the Rings,ARAGORN,GOLLUM,3
+Lord of the Rings,ARAGORN,HALDIR,2
+Lord of the Rings,ARAGORN,HALETH,1
+Lord of the Rings,ARAGORN,KING OF THE DEAD,2
+Lord of the Rings,ARAGORN,LEGOLAS,21
+Lord of the Rings,ARAGORN,LURTZ,1
+Lord of the Rings,ARAGORN,MAN-FLESH URUK,1
+Lord of the Rings,ARAGORN,MAN-WITH-MISSING-EYE,1
+Lord of the Rings,ARAGORN,MERRY,15
+Lord of the Rings,ARAGORN,MORDOR ORC,1
+Lord of the Rings,ARAGORN,MORWEN,1
+Lord of the Rings,ARAGORN,OLD WOMAN,1
+Lord of the Rings,ARAGORN,PIPPIN,13
+Lord of the Rings,ARAGORN,RANGER,2
+Lord of the Rings,ARAGORN,REFUGEES,1
+Lord of the Rings,ARAGORN,SAM,17
+Lord of the Rings,ARAGORN,SARUMAN,4
+Lord of the Rings,ARAGORN,SNAGA,1
+Lord of the Rings,ARAGORN,SOLDIER,4
+Lord of the Rings,ARAGORN,T HE ODE N,1
+Lord of the Rings,ARAGORN,THEODEN,7
+Lord of the Rings,ARAGORN,TREEBEARD,5
+Lord of the Rings,ARAGORN,WARG-RIDERS,1
+Lord of the Rings,ARAGORN,WHITE WIZARD,1
+Lord of the Rings,ARWEN,BOROMIR,1
+Lord of the Rings,ARWEN,ELROND,6
+Lord of the Rings,ARWEN,FARAMIR,1
+Lord of the Rings,ARWEN,FRODO,1
+Lord of the Rings,ARWEN,GALADRIEL,1
+Lord of the Rings,ARWEN,GANDALF,1
+Lord of the Rings,ARWEN,GIMLI,1
+Lord of the Rings,ARWEN,MADRIL,1
+Lord of the Rings,ARWEN,MERRY,1
+Lord of the Rings,ARWEN,PIPPIN,2
+Lord of the Rings,ARWEN,SAM,2
+Lord of the Rings,ARWEN,SARUMAN,1
+Lord of the Rings,ARWEN,TREEBEARD,1
+Lord of the Rings,ARWEN,WITCH KING,1
+Lord of the Rings,BEREG,GIMLI,1
+Lord of the Rings,BEREG,HALDIR,1
+Lord of the Rings,BEREG,LEGOLAS,1
+Lord of the Rings,BEREG,SOLDIER,1
+Lord of the Rings,BILBO,FRODO,7
+Lord of the Rings,BILBO,GALADRIEL,2
+Lord of the Rings,BILBO,GANDALF,7
+Lord of the Rings,BILBO,GOLLUM,1
+Lord of the Rings,BILBO,MERRY,1
+Lord of the Rings,BILBO,ODO PROUDFOOT,1
+Lord of the Rings,BILBO,PIPPIN,1
+Lord of the Rings,BILBO,SAM,1
+Lord of the Rings,BOROMIR,CROWD,1
+Lord of the Rings,BOROMIR,DUNLAND MAN,1
+Lord of the Rings,BOROMIR,ELROND,1
+Lord of the Rings,BOROMIR,FREDA,1
+Lord of the Rings,BOROMIR,FRODO,5
+Lord of the Rings,BOROMIR,GANDALF,7
+Lord of the Rings,BOROMIR,GIMLI,6
+Lord of the Rings,BOROMIR,GOLLUM,1
+Lord of the Rings,BOROMIR,LEGOLAS,7
+Lord of the Rings,BOROMIR,LURTZ,1
+Lord of the Rings,BOROMIR,MAN-FLESH URUK,1
+Lord of the Rings,BOROMIR,MERRY,4
+Lord of the Rings,BOROMIR,MORWEN,1
+Lord of the Rings,BOROMIR,PIPPIN,4
+Lord of the Rings,BOROMIR,SAM,5
+Lord of the Rings,BOROMIR,SARUMAN,2
+Lord of the Rings,BUTTERBUR,FRODO,2
+Lord of the Rings,BUTTERBUR,MERRY,1
+Lord of the Rings,BUTTERBUR,PIPPIN,1
+Lord of the Rings,BUTTERBUR,SAM,2
+Lord of the Rings,CELEBORN,GALADRIEL,1
+Lord of the Rings,CROWD,DUNLAND MAN,1
+Lord of the Rings,CROWD,FREDA,1
+Lord of the Rings,CROWD,FRODO,1
+Lord of the Rings,CROWD,GANDALF,1
+Lord of the Rings,CROWD,GIMLI,1
+Lord of the Rings,CROWD,GOLLUM,1
+Lord of the Rings,CROWD,LEGOLAS,1
+Lord of the Rings,CROWD,MAN-FLESH URUK,1
+Lord of the Rings,CROWD,MORWEN,1
+Lord of the Rings,CROWD,PIPPIN,1
+Lord of the Rings,CROWD,SAM,1
+Lord of the Rings,CROWD,SARUMAN,1
+Lord of the Rings,DAMROD,FARAMIR,1
+Lord of the Rings,DAMROD,FRODO,1
+Lord of the Rings,DAMROD,SAM,1
+Lord of the Rings,DEAGOL,GOLLUM,1
+Lord of the Rings,DENETHOR,FARAMIR,1
+Lord of the Rings,DENETHOR,GANDALF,1
+Lord of the Rings,DENETHOR,IORLAS,1
+Lord of the Rings,DENETHOR,PIPPIN,3
+Lord of the Rings,DUNLAND MAN,FREDA,1
+Lord of the Rings,DUNLAND MAN,FRODO,1
+Lord of the Rings,DUNLAND MAN,GANDALF,1
+Lord of the Rings,DUNLAND MAN,GIMLI,1
+Lord of the Rings,DUNLAND MAN,GOLLUM,1
+Lord of the Rings,DUNLAND MAN,LEGOLAS,1
+Lord of the Rings,DUNLAND MAN,MAN-FLESH URUK,1
+Lord of the Rings,DUNLAND MAN,MORWEN,1
+Lord of the Rings,DUNLAND MAN,PIPPIN,1
+Lord of the Rings,DUNLAND MAN,SAM,1
+Lord of the Rings,DUNLAND MAN,SARUMAN,1
+Lord of the Rings,ELROND,FARAMIR,1
+Lord of the Rings,ELROND,FRODO,2
+Lord of the Rings,ELROND,GALADRIEL,1
+Lord of the Rings,ELROND,GANDALF,4
+Lord of the Rings,ELROND,GIMLI,1
+Lord of the Rings,ELROND,ISILDUR,1
+Lord of the Rings,ELROND,LEGOLAS,1
+Lord of the Rings,ELROND,MADRIL,1
+Lord of the Rings,ELROND,MERRY,2
+Lord of the Rings,ELROND,PIPPIN,2
+Lord of the Rings,ELROND,SAM,3
+Lord of the Rings,ELROND,SARUMAN,1
+Lord of the Rings,ELROND,THEODEN,1
+Lord of the Rings,ELROND,TREEBEARD,1
+Lord of the Rings,EOMER,EOWYN,2
+Lord of the Rings,EOMER,GANDALF,1
+Lord of the Rings,EOMER,GIMLI,2
+Lord of the Rings,EOMER,LEGOLAS,2
+Lord of the Rings,EOMER,THEODEN,2
+Lord of the Rings,EOWYN,GANDALF,1
+Lord of the Rings,EOWYN,GIMLI,1
+Lord of the Rings,EOWYN,GOTHMOG,1
+Lord of the Rings,EOWYN,MERRY,2
+Lord of the Rings,EOWYN,T HE ODE N,1
+Lord of the Rings,EOWYN,THEODEN,5
+Lord of the Rings,EOWYN,WITCH KING,1
+Lord of the Rings,EOWYN,WITCH-KING,1
+Lord of the Rings,FARAMIR,FRODO,8
+Lord of the Rings,FARAMIR,GALADRIEL,1
+Lord of the Rings,FARAMIR,GAMLING,1
+Lord of the Rings,FARAMIR,GANDALF,3
+Lord of the Rings,FARAMIR,GIMLI,2
+Lord of the Rings,FARAMIR,GOLLUM,2
+Lord of the Rings,FARAMIR,GOTHMOG,1
+Lord of the Rings,FARAMIR,IORLAS,1
+Lord of the Rings,FARAMIR,MADRIL,4
+Lord of the Rings,FARAMIR,MERRY,2
+Lord of the Rings,FARAMIR,OLD WOMAN,1
+Lord of the Rings,FARAMIR,PIPPIN,3
+Lord of the Rings,FARAMIR,RANGER,3
+Lord of the Rings,FARAMIR,SAM,6
+Lord of the Rings,FARAMIR,TREEBEARD,2
+Lord of the Rings,FARMER MAGGOT,FRODO,1
+Lord of the Rings,FARMER MAGGOT,MERRY,1
+Lord of the Rings,FARMER MAGGOT,PIPPIN,1
+Lord of the Rings,FARMER MAGGOT,SAM,1
+Lord of the Rings,FREDA,FRODO,1
+Lord of the Rings,FREDA,GAMLING,1
+Lord of the Rings,FREDA,GANDALF,2
+Lord of the Rings,FREDA,GIMLI,2
+Lord of the Rings,FREDA,GOLLUM,1
+Lord of the Rings,FREDA,LEGOLAS,2
+Lord of the Rings,FREDA,MAN-FLESH URUK,1
+Lord of the Rings,FREDA,MORWEN,2
+Lord of the Rings,FREDA,OLD WOMAN,1
+Lord of the Rings,FREDA,PIPPIN,1
+Lord of the Rings,FREDA,REFUGEES,1
+Lord of the Rings,FREDA,SAM,1
+Lord of the Rings,FREDA,SARUMAN,1
+Lord of the Rings,FREDA,SHARKU,1
+Lord of the Rings,FREDA,SOLDIER,1
+Lord of the Rings,FRODO,GALADRIEL,2
+Lord of the Rings,FRODO,GAMLING,2
+Lord of the Rings,FRODO,GANDALF,27
+Lord of the Rings,FRODO,GATEKEEPER,1
+Lord of the Rings,FRODO,GIMLI,9
+Lord of the Rings,FRODO,GOLLUM,16
+Lord of the Rings,FRODO,GORBAG,1
+Lord of the Rings,FRODO,LEGOLAS,6
+Lord of the Rings,FRODO,MADRIL,2
+Lord of the Rings,FRODO,MAN-FLESH URUK,1
+Lord of the Rings,FRODO,MERRY,15
+Lord of the Rings,FRODO,MORWEN,1
+Lord of the Rings,FRODO,ODO PROUDFOOT,1
+Lord of the Rings,FRODO,OLD WOMAN,1
+Lord of the Rings,FRODO,PIPPIN,12
+Lord of the Rings,FRODO,RANGER,3
+Lord of the Rings,FRODO,SAM,45
+Lord of the Rings,FRODO,SARUMAN,3
+Lord of the Rings,FRODO,SME AGO L,1
+Lord of the Rings,FRODO,SOLDIER,1
+Lord of the Rings,FRODO,TREEBEARD,4
+Lord of the Rings,FRODO,WHITE WIZARD,1
+Lord of the Rings,G AN DA LF,GANDALF,1
+Lord of the Rings,G AN DA LF,PIPPIN,1
+Lord of the Rings,G AN DA LF,SOLDIER,1
+Lord of the Rings,GALADRIEL,GANDALF,2
+Lord of the Rings,GALADRIEL,GIMLI,1
+Lord of the Rings,GALADRIEL,GOLLUM,1
+Lord of the Rings,GALADRIEL,HALDIR,1
+Lord of the Rings,GALADRIEL,MADRIL,1
+Lord of the Rings,GALADRIEL,SAM,3
+Lord of the Rings,GAMLING,GANDALF,1
+Lord of the Rings,GAMLING,GIMLI,6
+Lord of the Rings,GAMLING,GRIMBOLD,1
+Lord of the Rings,GAMLING,HALETH,1
+Lord of the Rings,GAMLING,LEGOLAS,5
+Lord of the Rings,GAMLING,MAN-WITH-MISSING-EYE,1
+Lord of the Rings,GAMLING,MERRY,4
+Lord of the Rings,GAMLING,MORWEN,1
+Lord of the Rings,GAMLING,OLD WOMAN,2
+Lord of the Rings,GAMLING,PIPPIN,3
+Lord of the Rings,GAMLING,RANGER,2
+Lord of the Rings,GAMLING,REFUGEES,1
+Lord of the Rings,GAMLING,ROHAN CAPTAIN,1
+Lord of the Rings,GAMLING,ROHAN MARSHALL,1
+Lord of the Rings,GAMLING,SAM,1
+Lord of the Rings,GAMLING,SHARKU,1
+Lord of the Rings,GAMLING,SOLDIER,3
+Lord of the Rings,GAMLING,THEODEN,3
+Lord of the Rings,GAMLING,TREEBEARD,4
+Lord of the Rings,GAMLING,WARG-RIDERS,1
+Lord of the Rings,GANDALF,GIMLI,14
+Lord of the Rings,GANDALF,GOLLUM,4
+Lord of the Rings,GANDALF,IORLAS,1
+Lord of the Rings,GANDALF,LEGOLAS,8
+Lord of the Rings,GANDALF,MADRIL,1
+Lord of the Rings,GANDALF,MAN-FLESH URUK,1
+Lord of the Rings,GANDALF,MERRY,10
+Lord of the Rings,GANDALF,MORWEN,1
+Lord of the Rings,GANDALF,OLD WOMAN,1
+Lord of the Rings,GANDALF,PIPPIN,15
+Lord of the Rings,GANDALF,RANGER,1
+Lord of the Rings,GANDALF,SAM,13
+Lord of the Rings,GANDALF,SARUMAN,6
+Lord of the Rings,GANDALF,T HE ODE N,1
+Lord of the Rings,GANDALF,THEODEN,2
+Lord of the Rings,GANDALF,TREEBEARD,3
+Lord of the Rings,GANDALF,WHITE WIZARD,1
+Lord of the Rings,GIMLI,GOLLUM,3
+Lord of the Rings,GIMLI,HALDIR,2
+Lord of the Rings,GIMLI,HALETH,1
+Lord of the Rings,GIMLI,KING OF THE DEAD,1
+Lord of the Rings,GIMLI,LEGOLAS,23
+Lord of the Rings,GIMLI,MAN-FLESH URUK,1
+Lord of the Rings,GIMLI,MAN-WITH-MISSING-EYE,1
+Lord of the Rings,GIMLI,MERRY,11
+Lord of the Rings,GIMLI,MORDOR ORC,2
+Lord of the Rings,GIMLI,MORWEN,3
+Lord of the Rings,GIMLI,OLD WOMAN,2
+Lord of the Rings,GIMLI,PIPPIN,9
+Lord of the Rings,GIMLI,RANGER,1
+Lord of the Rings,GIMLI,REFUGEES,1
+Lord of the Rings,GIMLI,SAM,10
+Lord of the Rings,GIMLI,SARUMAN,3
+Lord of the Rings,GIMLI,SHARKU,1
+Lord of the Rings,GIMLI,SNAGA,2
+Lord of the Rings,GIMLI,SOLDIER,4
+Lord of the Rings,GIMLI,THEODEN,2
+Lord of the Rings,GIMLI,TREEBEARD,4
+Lord of the Rings,GIMLI,WARG-RIDERS,1
+Lord of the Rings,GIMLI,WHITE WIZARD,1
+Lord of the Rings,GIMLI,WITCH KING,1
+Lord of the Rings,GOLLUM,LEGOLAS,3
+Lord of the Rings,GOLLUM,MAN-FLESH URUK,1
+Lord of the Rings,GOLLUM,MERRY,1
+Lord of the Rings,GOLLUM,MORWEN,1
+Lord of the Rings,GOLLUM,PIPPIN,2
+Lord of the Rings,GOLLUM,SAM,16
+Lord of the Rings,GOLLUM,SARUMAN,1
+Lord of the Rings,GOLLUM,SME AGO L,1
+Lord of the Rings,GOLLUM,TREEBEARD,2
+Lord of the Rings,GOLLUM,WHITE WIZARD,1
+Lord of the Rings,GORBAG,ORC,1
+Lord of the Rings,GORBAG,SAM,2
+Lord of the Rings,GORBAG,SHAGRAT,2
+Lord of the Rings,GOTHMOG,LIEUTENANT,1
+Lord of the Rings,GOTHMOG,MADRIL,1
+Lord of the Rings,GOTHMOG,MERRY,1
+Lord of the Rings,GOTHMOG,ORC COMMANDER,1
+Lord of the Rings,GOTHMOG,RANGER,1
+Lord of the Rings,GOTHMOG,THEODEN,1
+Lord of the Rings,GOTHMOG,WITCH KING,1
+Lord of the Rings,GRIMBOLD,ROHAN MARSHALL,1
+Lord of the Rings,GRIMBOLD,THEODEN,1
+Lord of the Rings,HALDIR,LEGOLAS,1
+Lord of the Rings,HALDIR,SAM,1
+Lord of the Rings,HALDIR,SOLDIER,1
+Lord of the Rings,HALETH,LEGOLAS,1
+Lord of the Rings,IORLAS,PIPPIN,1
+Lord of the Rings,KING OF THE DEAD,PIPPIN,1
+Lord of the Rings,LEGOLAS,LURTZ,1
+Lord of the Rings,LEGOLAS,MAN-FLESH URUK,1
+Lord of the Rings,LEGOLAS,MAN-WITH-MISSING-EYE,1
+Lord of the Rings,LEGOLAS,MERRY,9
+Lord of the Rings,LEGOLAS,MORDOR ORC,2
+Lord of the Rings,LEGOLAS,MORWEN,3
+Lord of the Rings,LEGOLAS,OLD WOMAN,1
+Lord of the Rings,LEGOLAS,PIPPIN,8
+Lord of the Rings,LEGOLAS,RANGER,1
+Lord of the Rings,LEGOLAS,REFUGEES,1
+Lord of the Rings,LEGOLAS,SAM,7
+Lord of the Rings,LEGOLAS,SARUMAN,2
+Lord of the Rings,LEGOLAS,SHARKU,1
+Lord of the Rings,LEGOLAS,SNAGA,2
+Lord of the Rings,LEGOLAS,SOLDIER,4
+Lord of the Rings,LEGOLAS,TREEBEARD,3
+Lord of the Rings,LEGOLAS,WARG-RIDERS,1
+Lord of the Rings,LEGOLAS,WHITE WIZARD,1
+Lord of the Rings,LURTZ,MERRY,1
+Lord of the Rings,LURTZ,PIPPIN,1
+Lord of the Rings,LURTZ,SAM,1
+Lord of the Rings,LURTZ,SARUMAN,1
+Lord of the Rings,MADRIL,MERRY,2
+Lord of the Rings,MADRIL,PIPPIN,2
+Lord of the Rings,MADRIL,RANGER,1
+Lord of the Rings,MADRIL,SAM,2
+Lord of the Rings,MADRIL,TREEBEARD,2
+Lord of the Rings,MAN-FLESH URUK,MORWEN,1
+Lord of the Rings,MAN-FLESH URUK,PIPPIN,1
+Lord of the Rings,MAN-FLESH URUK,SAM,1
+Lord of the Rings,MAN-FLESH URUK,SARUMAN,1
+Lord of the Rings,MAN-WITH-MISSING-EYE,MERRY,1
+Lord of the Rings,MAN-WITH-MISSING-EYE,PIPPIN,1
+Lord of the Rings,MAN-WITH-MISSING-EYE,TREEBEARD,1
+Lord of the Rings,MERRY,MORDOR ORC,2
+Lord of the Rings,MERRY,MORWEN,1
+Lord of the Rings,MERRY,PIPPIN,27
+Lord of the Rings,MERRY,RANGER,1
+Lord of the Rings,MERRY,ROHAN CAPTAIN,1
+Lord of the Rings,MERRY,SAM,13
+Lord of the Rings,MERRY,SARUMAN,2
+Lord of the Rings,MERRY,SNAGA,2
+Lord of the Rings,MERRY,SOLDIER,2
+Lord of the Rings,MERRY,THEODEN,3
+Lord of the Rings,MERRY,TREEBEARD,9
+Lord of the Rings,MORDOR ORC,MORWEN,1
+Lord of the Rings,MORDOR ORC,PIPPIN,2
+Lord of the Rings,MORDOR ORC,SARUMAN,1
+Lord of the Rings,MORDOR ORC,SNAGA,2
+Lord of the Rings,MORWEN,OLD WOMAN,1
+Lord of the Rings,MORWEN,PIPPIN,2
+Lord of the Rings,MORWEN,REFUGEES,1
+Lord of the Rings,MORWEN,SAM,1
+Lord of the Rings,MORWEN,SARUMAN,2
+Lord of the Rings,MORWEN,SHARKU,1
+Lord of the Rings,MORWEN,SNAGA,1
+Lord of the Rings,MORWEN,SOLDIER,1
+Lord of the Rings,OLD WOMAN,RANGER,1
+Lord of the Rings,OLD WOMAN,REFUGEES,1
+Lord of the Rings,OLD WOMAN,SAM,1
+Lord of the Rings,OLD WOMAN,SHARKU,1
+Lord of the Rings,OLD WOMAN,SOLDIER,1
+Lord of the Rings,ORC,SAM,1
+Lord of the Rings,ORC,SHAGRAT,1
+Lord of the Rings,ORC OVERSEER,SARUMAN,2
+Lord of the Rings,PIPPIN,RANGER,1
+Lord of the Rings,PIPPIN,SAM,12
+Lord of the Rings,PIPPIN,SARUMAN,3
+Lord of the Rings,PIPPIN,SNAGA,2
+Lord of the Rings,PIPPIN,SOLDIER,2
+Lord of the Rings,PIPPIN,THEODEN,1
+Lord of the Rings,PIPPIN,TREEBEARD,9
+Lord of the Rings,RANGER,SAM,1
+Lord of the Rings,RANGER,SOLDIER,1
+Lord of the Rings,RANGER,TREEBEARD,1
+Lord of the Rings,REFUGEES,SHARKU,1
+Lord of the Rings,REFUGEES,SOLDIER,1
+Lord of the Rings,ROHAN CAPTAIN,TREEBEARD,1
+Lord of the Rings,ROHAN MARSHALL,THEODEN,1
+Lord of the Rings,SAM,SARUMAN,2
+Lord of the Rings,SAM,SHAGRAT,1
+Lord of the Rings,SAM,SME AGO L,1
+Lord of the Rings,SAM,TREEBEARD,2
+Lord of the Rings,SAM,WHITE WIZARD,1
+Lord of the Rings,SARUMAN,SNAGA,1
+Lord of the Rings,SARUMAN,TREEBEARD,1
+Lord of the Rings,SHARKU,SOLDIER,1
+Lord of the Rings,SOLDIER,THEODEN,1
+Lord of the Rings,SOLDIER,TREEBEARD,2
+Lord of the Rings,T HE ODE N,THEODEN,1
+Lord of the Rings,THEODEN,TREEBEARD,1
+Lord of the Rings,THEODEN,WITCH KING,1
+Lord of the Rings,TREEBEARD,WHITE WIZARD,1
+Star Wars,ACKBAR,CONTROLLER,1
+Star Wars,ACKBAR,GENERAL MADINE,1
+Star Wars,ACKBAR,HAN,1
+Star Wars,ACKBAR,LANDO,6
+Star Wars,ACKBAR,LEIA,1
+Star Wars,ACKBAR,LUKE,1
+Star Wars,ACKBAR,MON MOTHMA,1
+Star Wars,ACKBAR,REBEL PILOT,2
+Star Wars,ACKBAR,THREEPIO,1
+Star Wars,ACKBAR,VOICE,1
+Star Wars,ACKBAR,WEDGE,1
+Star Wars,ACKBAR,Y-WING PILOT,1
+Star Wars,ANNOUNCER,CONTROLLER,1
+Star Wars,ANNOUNCER,DACK,1
+Star Wars,ANNOUNCER,HAN,2
+Star Wars,ANNOUNCER,LEIA,2
+Star Wars,ANNOUNCER,LUKE,2
+Star Wars,ANNOUNCER,THREEPIO,2
+Star Wars,ASTRO-OFFICER,VADER,1
+Star Wars,AUNT BERU,LEIA,1
+Star Wars,AUNT BERU,LUKE,3
+Star Wars,AUNT BERU,OWEN,3
+Star Wars,AUNT BERU,THREEPIO,2
+Star Wars,BARTENDER,BEN,1
+Star Wars,BARTENDER,CREATURE,1
+Star Wars,BARTENDER,HUMAN,1
+Star Wars,BARTENDER,LUKE,1
+Star Wars,BARTENDER,THREEPIO,1
+Star Wars,BEN,BIGGS,1
+Star Wars,BEN,CHIEF,1
+Star Wars,BEN,CREATURE,2
+Star Wars,BEN,HAN,11
+Star Wars,BEN,HUMAN,1
+Star Wars,BEN,LEIA,3
+Star Wars,BEN,LUKE,25
+Star Wars,BEN,OFFICER,1
+Star Wars,BEN,RED LEADER,1
+Star Wars,BEN,THREEPIO,7
+Star Wars,BEN,TROOPER,2
+Star Wars,BEN,VADER,1
+Star Wars,BEN,YODA,2
+Star Wars,BIB,JABBA,1
+Star Wars,BIB,LUKE,1
+Star Wars,BIB,THREEPIO,2
+Star Wars,BIGGS,CAMIE,2
+Star Wars,BIGGS,CHIEF,1
+Star Wars,BIGGS,DEAK,1
+Star Wars,BIGGS,FIXER,2
+Star Wars,BIGGS,LEIA,1
+Star Wars,BIGGS,LUKE,4
+Star Wars,BIGGS,RED LEADER,2
+Star Wars,BIGGS,THREEPIO,1
+Star Wars,BOBA FETT,CONTROLLER,1
+Star Wars,BOBA FETT,HAN,1
+Star Wars,BOBA FETT,LANDO,2
+Star Wars,BOBA FETT,LEIA,1
+Star Wars,BOBA FETT,OFFICER,1
+Star Wars,BOBA FETT,PIETT,1
+Star Wars,BOBA FETT,THREEPIO,1
+Star Wars,BOBA FETT,VADER,3
+Star Wars,BOUSHH,HAN,1
+Star Wars,BOUSHH,JABBA,2
+Star Wars,BOUSHH,LEIA,1
+Star Wars,BOUSHH,OOLA,1
+Star Wars,BOUSHH,THREEPIO,2
+Star Wars,CAMIE,DEAK,1
+Star Wars,CAMIE,FIXER,2
+Star Wars,CAMIE,LUKE,2
+Star Wars,CAPTAIN,CHIEF,1
+Star Wars,CAPTAIN,CONTROLLER,1
+Star Wars,CHIEF,LEIA,1
+Star Wars,CHIEF,LUKE,1
+Star Wars,CHIEF,RED LEADER,1
+Star Wars,CHIEF,THREEPIO,1
+Star Wars,COMMANDER,CONTROLLER,1
+Star Wars,COMMANDER,HAN,2
+Star Wars,COMMANDER,LEIA,3
+Star Wars,COMMANDER,LUKE,1
+Star Wars,COMMANDER,OFFICER,1
+Star Wars,COMMANDER,PIETT,2
+Star Wars,COMMANDER,STORMTROOPER,1
+Star Wars,COMMANDER,THREEPIO,2
+Star Wars,COMMANDER,VADER,2
+Star Wars,CONTROLLER,HAN,4
+Star Wars,CONTROLLER,LANDO,1
+Star Wars,CONTROLLER,LEIA,3
+Star Wars,CONTROLLER,LUKE,1
+Star Wars,CONTROLLER,OFFICER,1
+Star Wars,CONTROLLER,PIETT,2
+Star Wars,CONTROLLER,REBEL PILOT,1
+Star Wars,CONTROLLER,RIEEKAN,2
+Star Wars,CONTROLLER,SHUTTLE CAPTAIN,1
+Star Wars,CONTROLLER,THREEPIO,2
+Star Wars,CONTROLLER,VADER,1
+Star Wars,CONTROLLER,WEDGE,1
+Star Wars,CREATURE,HUMAN,1
+Star Wars,CREATURE,LUKE,3
+Star Wars,CREATURE,STRANGE VOICE,1
+Star Wars,CREATURE,THREEPIO,1
+Star Wars,CREATURE,YODA,1
+Star Wars,DACK,LUKE,3
+Star Wars,DEAK,FIXER,1
+Star Wars,DEAK,LUKE,1
+Star Wars,DERLIN,HOBBIE,1
+Star Wars,DERLIN,LEIA,1
+Star Wars,DERLIN,LIEUTENANT,1
+Star Wars,DERLIN,PILOTS,1
+Star Wars,DERLIN,THREEPIO,1
+Star Wars,DODONNA,GOLD LEADER,1
+Star Wars,DODONNA,LUKE,1
+Star Wars,DODONNA,WEDGE,1
+Star Wars,EMPEROR,LUKE,5
+Star Wars,EMPEROR,VADER,7
+Star Wars,FIXER,LUKE,2
+Star Wars,GENERAL MADINE,HAN,1
+Star Wars,GENERAL MADINE,LANDO,1
+Star Wars,GENERAL MADINE,LEIA,1
+Star Wars,GENERAL MADINE,LUKE,1
+Star Wars,GENERAL MADINE,MON MOTHMA,1
+Star Wars,GENERAL MADINE,THREEPIO,1
+Star Wars,GENERAL MADINE,VOICE,1
+Star Wars,GOLD LEADER,LUKE,1
+Star Wars,GOLD LEADER,WEDGE,1
+Star Wars,GRAY LEADER,GREEN LEADER,1
+Star Wars,GRAY LEADER,LANDO,1
+Star Wars,GRAY LEADER,WEDGE,1
+Star Wars,GREEDO,HAN,1
+Star Wars,GREEN LEADER,LANDO,1
+Star Wars,GREEN LEADER,WEDGE,1
+Star Wars,GUARD,VADER,1
+Star Wars,HAN,INTERCOM VOICE,2
+Star Wars,HAN,JABBA,2
+Star Wars,HAN,LANDO,12
+Star Wars,HAN,LEIA,63
+Star Wars,HAN,LUKE,43
+Star Wars,HAN,MON MOTHMA,1
+Star Wars,HAN,OFFICER,5
+Star Wars,HAN,RIEEKAN,3
+Star Wars,HAN,SCOUT,1
+Star Wars,HAN,STORMTROOPER,2
+Star Wars,HAN,TECHNICIAN,1
+Star Wars,HAN,THREEPIO,49
+Star Wars,HAN,TROOPER,3
+Star Wars,HAN,VADER,2
+Star Wars,HAN,VOICE,1
+Star Wars,HAN,ZEV,1
+Star Wars,HOBBIE,LEIA,1
+Star Wars,HOBBIE,PILOTS,1
+Star Wars,HUMAN,LUKE,1
+Star Wars,HUMAN,THREEPIO,1
+Star Wars,IMPERIAL SOLDIER,LANDO,1
+Star Wars,IMPERIAL SOLDIER,VADER,1
+Star Wars,INTERCOM VOICE,LEIA,1
+Star Wars,INTERCOM VOICE,LUKE,1
+Star Wars,INTERCOM VOICE,OFFICER,1
+Star Wars,INTERCOM VOICE,TARKIN,3
+Star Wars,INTERCOM VOICE,THREEPIO,1
+Star Wars,INTERCOM VOICE,VADER,2
+Star Wars,JABBA,LEIA,1
+Star Wars,JABBA,LUKE,2
+Star Wars,JABBA,OOLA,1
+Star Wars,JABBA,THREEPIO,6
+Star Wars,JANSON,WEDGE,2
+Star Wars,JERJERROD,VADER,1
+Star Wars,LANDO,LEIA,12
+Star Wars,LANDO,LUKE,6
+Star Wars,LANDO,MON MOTHMA,1
+Star Wars,LANDO,NAVIGATOR,1
+Star Wars,LANDO,OFFICER,1
+Star Wars,LANDO,REBEL PILOT,4
+Star Wars,LANDO,RED LEADER,1
+Star Wars,LANDO,RED THREE,1
+Star Wars,LANDO,RED TWO,1
+Star Wars,LANDO,THREEPIO,8
+Star Wars,LANDO,VADER,4
+Star Wars,LANDO,VOICE,1
+Star Wars,LANDO,WEDGE,6
+Star Wars,LANDO,Y-WING PILOT,1
+Star Wars,LEIA,LUKE,26
+Star Wars,LEIA,MON MOTHMA,1
+Star Wars,LEIA,MOTTI,1
+Star Wars,LEIA,OFFICER,2
+Star Wars,LEIA,PILOTS,1
+Star Wars,LEIA,RED LEADER,1
+Star Wars,LEIA,RIEEKAN,4
+Star Wars,LEIA,SCOUT,2
+Star Wars,LEIA,STORMTROOPER,2
+Star Wars,LEIA,TARKIN,1
+Star Wars,LEIA,TECHNICIAN,1
+Star Wars,LEIA,THREEPIO,42
+Star Wars,LEIA,TROOPER,1
+Star Wars,LEIA,VADER,2
+Star Wars,LEIA,VOICE,1
+Star Wars,LEIA,WILLARD,1
+Star Wars,LIEUTENANT,THREEPIO,1
+Star Wars,LUKE,MEDICAL DROID,1
+Star Wars,LUKE,MON MOTHMA,1
+Star Wars,LUKE,OFFICER,2
+Star Wars,LUKE,OWEN,3
+Star Wars,LUKE,RED LEADER,2
+Star Wars,LUKE,SCOUT,1
+Star Wars,LUKE,STRANGE VOICE,1
+Star Wars,LUKE,TECHNICIAN,1
+Star Wars,LUKE,THREEPIO,25
+Star Wars,LUKE,TROOPER,3
+Star Wars,LUKE,VADER,7
+Star Wars,LUKE,VOICE,1
+Star Wars,LUKE,WEDGE,3
+Star Wars,LUKE,YODA,6
+Star Wars,LUKE,ZEV,1
+Star Wars,MON MOTHMA,THREEPIO,1
+Star Wars,MON MOTHMA,VOICE,1
+Star Wars,MOTTI,TAGGE,1
+Star Wars,MOTTI,TARKIN,2
+Star Wars,MOTTI,VADER,1
+Star Wars,NEEDA,OFFICER,1
+Star Wars,NEEDA,PIETT,1
+Star Wars,NEEDA,VADER,1
+Star Wars,NINEDENINE,THREEPIO,1
+Star Wars,OFFICER,OPERATOR,1
+Star Wars,OFFICER,TARKIN,3
+Star Wars,OFFICER,THREEPIO,3
+Star Wars,OFFICER,TROOPER,2
+Star Wars,OFFICER,VADER,6
+Star Wars,OOLA,THREEPIO,1
+Star Wars,OWEN,THREEPIO,2
+Star Wars,OZZEL,PIETT,2
+Star Wars,OZZEL,VADER,2
+Star Wars,OZZEL,VEERS,1
+Star Wars,PIETT,VADER,8
+Star Wars,PIETT,VEERS,1
+Star Wars,PIETT,VOICE,1
+Star Wars,REBEL CAPTAIN,REBEL FIGHTER,1
+Star Wars,REBEL PILOT,VEERS,1
+Star Wars,REBEL PILOT,WALKER PILOT,1
+Star Wars,REBEL PILOT,WEDGE,3
+Star Wars,REBEL PILOT,Y-WING PILOT,1
+Star Wars,RED LEADER,THREEPIO,1
+Star Wars,RED THREE,RED TWO,1
+Star Wars,RED THREE,WEDGE,1
+Star Wars,RED TWO,WEDGE,1
+Star Wars,RIEEKAN,THREEPIO,1
+Star Wars,STORMTROOPER,THREEPIO,2
+Star Wars,STRANGE VOICE,THREEPIO,1
+Star Wars,TAGGE,TARKIN,1
+Star Wars,TAGGE,VADER,1
+Star Wars,TARKIN,TROOPER,1
+Star Wars,TARKIN,VADER,6
+Star Wars,TECHNICIAN,THREEPIO,1
+Star Wars,THREEPIO,TROOPER,3
+Star Wars,THREEPIO,VADER,1
+Star Wars,THREEPIO,VOICE,2
+Star Wars,TROOPER,VADER,1
+Star Wars,VADER,VEERS,1
+Star Wars,VADER,VOICE,1
