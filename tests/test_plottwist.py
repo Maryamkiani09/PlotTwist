@@ -116,3 +116,15 @@ def test_web_app_end_to_end():
     at.text_input(key="q").set_value("What if Luke had refused to leave Tatooine?").run()
     at.button(key="ask").click().run()
     assert not at.exception and len(at.session_state["whatif"]["res"]["context"]) == 3
+
+
+def test_art_cache_roundtrip_and_fallback_art(eng, tmp_path):
+    from PIL import Image
+    prompt = "wide establishing shot of Bag End, test"
+    assert pc.cached_art(prompt, tmp_path) is None
+    pc.save_art(prompt, Image.new("RGB", (40, 30), (200, 10, 10)), tmp_path)
+    assert pc.cached_art(prompt, tmp_path).size == (40, 30)
+    w, lam = pc.PRESETS["Recommended (tuned on story events)"]
+    panels, _, _ = eng.catchup(eng.films("Star Wars")[:1], w, lam, 12, 3)
+    for p in panels:                                         # built-in art is drawn for every kind of shot and setting
+        assert eng.draw_panel(p).size == (eng.PW, eng.PH)
