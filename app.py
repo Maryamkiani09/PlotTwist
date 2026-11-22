@@ -84,21 +84,30 @@ with tab_catchup:
         panels, table, recap = eng.catchup(prior, w, lam, K, spf)
         t_select = time.perf_counter() - t0
         arts = {}
-        if use_ai and use_art:
-            bar = st.progress(0.0, text="Asking the image service for artwork…")
-            for n, p in enumerate(panels[:n_art]):
-                art = pc.fetch_art(p["image_prompt"], api_key)
-                if art is not None:
-                    arts[p["panel_id"]] = art
-                bar.progress((n + 1) / max(min(n_art, len(panels)), 1), text=f"Artwork {n + 1}/{min(n_art, len(panels))}")
-                if not api_key and n < n_art - 1:
-                    time.sleep(15)                                   # the key-less free tier is rate limited
-            bar.empty()
-            if not arts:
-                st.warning("The image service did not answer, so the built-in comic layout is shown instead.")
+        for p in panels:                                                  # pre-made artwork shipped in data/art_cache (instant, no internet)
+            hit = pc.cached_art(p["image_prompt"])
+            if hit is not None:
+                arts[p["panel_id"]] = hit
+        n_shipped = len(arts)
+        if use_ai and use_art:                                            # optional live AI art only for panels that have no shipped art
+            todo = [p for p in panels[:n_art] if p["panel_id"] not in arts]
+            if todo:
+                bar = st.progress(0.0, text="Asking the image service for artwork…")
+                got = 0
+                for n, p in enumerate(todo):
+                    art = pc.fetch_art(p["image_prompt"], api_key)
+                    if art is not None:
+                        arts[p["panel_id"]] = art
+                        got += 1
+                    bar.progress((n + 1) / len(todo), text=f"Artwork {n + 1}/{len(todo)}")
+                    if not api_key and n < len(todo) - 1:
+                        time.sleep(15)                                    # the key-less free tier is rate limited
+                bar.empty()
+                if not got:
+                    st.warning("The image service did not answer, so the built-in comic art is shown for those panels.")
         pages = eng.compose_pages(panels, arts, title=f"Before {target}")
         st.session_state["catchup"] = dict(franchise=fr, target=target, panels=panels, table=table, recap=recap, pages=pages, prior=prior,
-                                           seconds=time.perf_counter() - t0, select_ms=t_select * 1000, ai_art=len(arts))
+                                           seconds=time.perf_counter() - t0, select_ms=t_select * 1000, ai_art=len(arts), shipped=n_shipped)
 
     res = st.session_state.get("catchup")
     if res and res["franchise"] == fr:
@@ -121,6 +130,7 @@ with tab_catchup:
                 st.warning("The AI service is not reachable right now. The recap above is the algorithm's own output.")
 
         st.markdown("#### Comic pages")
+        st.caption(f"{res['shipped']} of {len(res['panels'])} panels use pre-made artwork; the rest use the built-in comic art." if res["shipped"] else "Built-in comic art (no internet needed).")
         for pg in res["pages"]:
             st.image(pg, width="stretch")
         buf = io.BytesIO()

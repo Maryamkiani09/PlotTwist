@@ -4,6 +4,7 @@ PlotTwist core -- every algorithm behind the web app (no Streamlit imports, so i
 Pipeline:  Phase-2 dataset  ->  character graph  ->  scene scoring + selection  ->  comic panels  ->  comic pages
                             ->  TF-IDF retrieval  ->  "What If?" (RAG)  [LLM and image API are optional extras]
 """
+import hashlib
 import io
 import json
 import math
@@ -17,7 +18,7 @@ import numpy as np
 import pandas as pd
 import requests
 from matplotlib import font_manager
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from scipy.stats import rankdata
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
@@ -364,33 +365,93 @@ class Engine:
                 cur = w
         return out + ([cur] if cur else [])
 
-    def _decorate(self, d, shot, seed):
+    @staticmethod
+    def _figure(d, cx, base, h, col=(12, 12, 24, 235), rim=(255, 255, 255, 70)):
+        """a simple character silhouette: head, shoulders and body (cx = centre x, base = feet y, h = total height)"""
+        hr = h * 0.13
+        top = base - h
+        d.ellipse((cx - hr, top, cx + hr, top + 2 * hr), fill=col, outline=rim, width=2)
+        d.polygon([(cx - hr * 0.5, top + 1.9 * hr), (cx + hr * 0.5, top + 1.9 * hr), (cx + hr * 2.1, top + 2.6 * hr), (cx + hr * 1.6, base),
+                   (cx - hr * 1.6, base), (cx - hr * 2.1, top + 2.6 * hr)], fill=col, outline=rim)
+
+    def _scene_art(self, p):
+        """built-in artwork (no internet): sky or room, sun/moon, stars, mountains, silhouettes, speed lines, halftone, vignette"""
         PW, PH = self.PW, self.PH
+        st, shot = p["setting"], p["shot"]
+        seed = p["panel_id"] * 31 + p["scene_id"]
         r = random.Random(seed)
-        if shot.startswith("dynamic"):
-            for _ in range(70):
+        top, bot = self._palette(st)
+        im = self._gradient(PW, PH, top, bot).convert("RGBA")
+        d = ImageDraw.Draw(im, "RGBA")
+        night = st["tod"] in ("NIGHT", "DUSK", "EVENING")
+        horizon = int(PH * 0.64)
+        if st["ie"].startswith("INT"):                                           # a room: floor, perspective lines, window, pillars
+            d.rectangle((0, horizon, PW, PH), fill=(0, 0, 0, 80))
+            for k in range(-7, 8):
+                d.line((PW / 2 + k * 36, horizon, PW / 2 + k * 200, PH), fill=(0, 0, 0, 50), width=2)
+            for k in range(1, 5):
+                y = horizon + (PH - horizon) * (k / 4) ** 1.7
+                d.line((0, y, PW, y), fill=(0, 0, 0, 45), width=2)
+            wx = r.randint(100, PW - 340)
+            d.polygon([(wx, 250), (wx + 210, 250), (wx + 330, PH), (wx - 120, PH)], fill=(255, 244, 200, 38))
+            d.rectangle((wx, 60, wx + 210, 250), fill=(255, 244, 205, 175), outline=(0, 0, 0, 220), width=6)
+            d.line((wx + 105, 60, wx + 105, 250), fill=(0, 0, 0, 220), width=5)
+            d.line((wx, 155, wx + 210, 155), fill=(0, 0, 0, 220), width=5)
+            for x in (50, PW - 50):
+                d.rectangle((x - 20, 0, x + 20, horizon), fill=(0, 0, 0, 85))
+        else:                                                                    # outdoors: stars, sun / moon with glow, two mountain ridges, ground
+            if night:
+                for _ in range(110):
+                    x, y, sz = r.randint(0, PW), r.randint(0, int(PH * 0.6)), r.choice((1, 1, 2, 3))
+                    d.ellipse((x, y, x + sz, y + sz), fill=(255, 255, 255, r.randint(110, 255)))
+            cx, cy, rad = r.randint(110, PW - 110), r.randint(70, 170), r.randint(32, 50)
+            glow, core = ((200, 210, 255), (245, 242, 220)) if night else ((255, 230, 150), (255, 250, 220))
+            halo = Image.new("RGBA", (PW, PH), (0, 0, 0, 0))
+            ImageDraw.Draw(halo).ellipse((cx - rad * 2.6, cy - rad * 2.6, cx + rad * 2.6, cy + rad * 2.6), fill=glow + (130,))
+            im.alpha_composite(halo.filter(ImageFilter.GaussianBlur(34)))
+            d = ImageDraw.Draw(im, "RGBA")
+            d.ellipse((cx - rad, cy - rad, cx + rad, cy + rad), fill=core + (255,))
+            for layer, (base, amp, alpha) in enumerate(((0.58, 80, 95), (0.72, 55, 150))):
+                pts = [(0, PH)] + [(x, PH * base - amp * math.sin(x / (120 - 35 * layer) + seed % 7 + 2 * layer) - r.randint(0, 20))
+                                   for x in range(0, PW + 30, 30)] + [(PW, PH)]
+                d.polygon(pts, fill=(8, 10, 26, alpha))
+            d.rectangle((0, horizon + 40, PW, PH), fill=(6, 8, 20, 120))
+        for y in range(0, PH, 14):                                               # comic halftone dots
+            for x in range((y // 14 % 2) * 7, PW, 14):
+                d.ellipse((x, y, x + 3, y + 3), fill=(0, 0, 0, 24))
+        if shot.startswith("dynamic"):                                           # speed lines + impact burst
+            for _ in range(80):
                 a = r.uniform(0, 2 * math.pi)
-                r0, r1 = r.uniform(120, 200), r.uniform(420, 520)
+                r0, r1 = r.uniform(130, 210), r.uniform(430, 540)
                 d.line((PW / 2 + r0 * math.cos(a), PH / 2 + r0 * math.sin(a) * 0.8, PW / 2 + r1 * math.cos(a), PH / 2 + r1 * math.sin(a) * 0.8),
-                       fill=(255, 255, 255, 70), width=r.randint(2, 5))
-        elif shot.startswith("close-up"):
-            d.ellipse((PW / 2 - 85, 120, PW / 2 + 85, 320), fill=(15, 15, 25, 150))
-            d.pieslice((PW / 2 - 210, 300, PW / 2 + 210, 700), 180, 360, fill=(15, 15, 25, 150))
+                       fill=(255, 255, 255, 80), width=r.randint(2, 5))
+            pts = [(PW / 2 + (70 if k % 2 == 0 else 36) * math.cos(k * math.pi / 9), PH * 0.30 + (70 if k % 2 == 0 else 36) * math.sin(k * math.pi / 9))
+                   for k in range(18)]
+            d.polygon(pts, fill=(255, 220, 60, 150), outline=(0, 0, 0, 200))
+        n = max(1, len(p["characters"]))
+        if shot.startswith("close-up"):
+            self._figure(d, PW / 2, PH + 30, PH * 0.98)
+        elif shot.startswith("wide"):
+            for k in range(r.randint(1, 2)):
+                self._figure(d, r.randint(int(PW * 0.2), int(PW * 0.8)), horizon + 70 + 25 * k, 120)
         else:
-            pts = [(0, PH)] + [(x, PH - 150 - 60 * math.sin(x / 90 + seed % 7) - r.randint(0, 25)) for x in range(0, PW + 40, 40)] + [(PW, PH)]
-            d.polygon(pts, fill=(15, 15, 25, 120))
+            gap = PW / (n + 1)
+            for k in range(n):
+                self._figure(d, gap * (k + 1), PH - 40, PH * (0.62 if n < 3 else 0.52), col=(12, 12, 24, 240 - 25 * k))
+        if getattr(self, "_vig", None) is None:                                  # vignette (computed once)
+            yy, xx = np.mgrid[0:PH, 0:PW]
+            dist = np.sqrt(((xx - PW / 2) / (PW / 2)) ** 2 + ((yy - PH / 2) / (PH / 2)) ** 2)
+            self._vig = Image.fromarray((np.clip(dist - 0.55, 0, 1) * 150).astype(np.uint8))
+        shade = Image.new("RGBA", (PW, PH), (0, 0, 0, 0))
+        shade.putalpha(self._vig)
+        return Image.alpha_composite(im, shade).convert("RGB")
 
     def draw_panel(self, p, art=None):
         PW, PH = self.PW, self.PH
         fp = font_manager.findfont("DejaVu Sans")
         fb = font_manager.findfont(font_manager.FontProperties(family="DejaVu Sans", weight="bold"))
-        im = art.resize((PW, PH)) if art is not None else self._gradient(PW, PH, *self._palette(p["setting"]))
+        im = art.resize((PW, PH)) if art is not None else self._scene_art(p)
         d = ImageDraw.Draw(im, "RGBA")
-        if art is None:
-            for y in range(0, PH, 14):
-                for x in range((y // 14 % 2) * 7, PW, 14):
-                    d.ellipse((x, y, x + 3, y + 3), fill=(0, 0, 0, 28))
-            self._decorate(d, p["shot"], p["panel_id"] * 31 + p["scene_id"])
         f_s, f_m, f_b = ImageFont.truetype(fp, 17), ImageFont.truetype(fp, 20), ImageFont.truetype(fb, 18)
         if p["caption"]:
             ls = self._wrap(d, p["caption"], f_m, PW - 90)[:4]
@@ -587,7 +648,34 @@ def llm_chat(messages, api_key="", timeout=90):
     return None
 
 
-def fetch_art(prompt, api_key="", seed=SEED, size=(760, 560), timeout=90):
+ART_DIR = Path(__file__).parent / "data" / "art_cache"
+
+
+def art_key(prompt):
+    return hashlib.sha1(prompt.encode("utf-8")).hexdigest()[:16]
+
+
+def cached_art(prompt, art_dir=None):
+    """pre-made artwork shipped with the app (instant, no internet). Returns a PIL image or None."""
+    f = Path(art_dir or ART_DIR) / f"{art_key(prompt)}.jpg"
+    try:
+        return Image.open(f).convert("RGB") if f.exists() else None
+    except Exception:
+        return None
+
+
+def save_art(prompt, img, art_dir=None):
+    d = Path(art_dir or ART_DIR)
+    d.mkdir(parents=True, exist_ok=True)
+    img.convert("RGB").save(d / f"{art_key(prompt)}.jpg", quality=85)
+
+
+def fetch_art(prompt, api_key="", seed=SEED, size=(760, 560), timeout=90, use_cache=True):
+    """artwork for one panel: the shipped cache first, then the optional free image API (None if neither works)"""
+    if use_cache:
+        hit = cached_art(prompt)
+        if hit is not None:
+            return hit
     q = urllib.parse.quote(prompt[:400])
     if api_key:
         url, headers = f"https://gen.pollinations.ai/image/{q}?width={size[0]}&height={size[1]}&seed={seed}&nologo=true", {"Authorization": f"Bearer {api_key}"}

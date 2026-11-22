@@ -37,13 +37,15 @@ The first start takes a few seconds (it builds the models); after that every cli
 ## Run the tests
 ```bash
 pip install pytest
-pytest -q          # 18 tests: algorithms, rule checker, retrieval, and the whole web app (all tabs)
+pytest -q          # 19 tests: algorithms, rule checker, retrieval, and the whole web app (all tabs)
 ```
 
 ## Project structure
 ```
 app.py                 Streamlit user interface (4 tabs)
+make_art_cache.py      one-off script: pre-generates AI artwork into data/art_cache/ (shipped with the app)
 plottwist_core.py      all algorithms (graph, scoring, selection, panels, comic composer, retrieval, LLM/image helpers)
+data/art_cache/        pre-made comic artwork (optional; panels without it use the built-in art)
 data/processed/        Phase-2 dataset: scenes.csv, dialogue_lines.csv, characters.csv, character_edges.csv
 tests/                 automated tests
 F26-2.ipynb            reproducibility notebook (runs every feature headless + the evaluation)
