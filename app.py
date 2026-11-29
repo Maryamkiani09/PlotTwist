@@ -233,7 +233,10 @@ with tab_whatif:
         res_w = w["res"]
         if res_w["answer"]:
             st.markdown("#### Your alternate story")
-            st.success(res_w["answer"]) if not res_w["problems"] else st.warning(res_w["answer"])
+            if not res_w["problems"]:
+                st.success(res_w["answer"])
+            else:
+                st.warning(res_w["answer"])
             st.caption("Checked against the scenes below." if not res_w["problems"] else "Heads up: this one drifted a little from the scenes below.")
         else:
             st.info("Storytelling is switched off or busy, so here are the real scenes that match your idea.")
