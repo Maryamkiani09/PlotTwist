@@ -1,68 +1,37 @@
-# 🎬 PlotTwist — AI-powered movie catch-up with comic-style visual summaries
+🎬 PlotTwist
 
-Group **F26-2** · AI2002 Artificial Intelligence (BS-SE-5A) · Track A (Application Development)
+Skipped the earlier films? Catch up in under a minute. PlotTwist turns a film saga into a comic-style recap, a character map and a “what if?” story machine, all grounded in the real scripts.
 
-Pick the film you are about to watch, and PlotTwist gives you a **comic-style recap of the earlier films**, a **character map**, and a **“What if?” simulator** grounded in the real scripts.
-Franchises: *Lord of the Rings* (3 films) and the *Star Wars* original trilogy (3 films).
+👉 Live app: https://plottwist-f26-2.streamlit.app/
 
-> **Our algorithms do the heavy lifting; AI only supports them.** Scene picking, comic layout, character graph and retrieval are our own code.
-> The free LLM / image services are optional extras (the app works without them).
+What you can do
+📖 Catch me up — choose the film you're about to watch and get a comic recap of the earlier films, a “who's who”, and an explanation of why each scene was picked. Download the comic as PNG.
+👥 Characters — see how important a character is, who they share scenes with, where they appear in each film, and an interactive map of their circle.
+🔮 What if? — ask “What if Gandalf had not fallen in Moria?” PlotTwist finds the closest real scenes and (optionally) an AI writes three comic beats based only on them.
 
-## Features
-| Tab | What it does |
-|---|---|
-| 🎬 Catch me up | Scores every scene (6 features incl. TextRank), picks key scenes with MMR + a timeline quota, turns them into comic panels, draws comic pages (PNG zip / JSON download), shows *why* each scene was chosen and a “who's who”. Optional AI artwork + AI-polished recap. |
-| 👥 Characters | Importance rank, dialogue per film, closest co-stars, where the character appears in each film, interactive network (hover). |
-| 🔮 What if? | TF-IDF retrieval of the 3 most relevant real scenes → strict system prompt → optional LLM answer in 3 comic beats → automatic rule check (3 panels, ≤120 words, only characters from the scenes) with one rewrite. Optional no-retrieval baseline. |
-| ℹ️ About & evaluation | Dataset size, measured quality (49 gold story events), fairness check, limitations. |
+Sagas included: The Lord of the Rings (3 films) and the Star Wars original trilogy (3 films).
 
-## Run it locally
-```bash
-git clone <your-repo-url> && cd <repo>
+How it works
+
+Scripts → scenes, speakers and dialogue → a character graph (PageRank, communities) → scene scoring with TextRank and other signals → key-scene selection spread across the film → rule-based comic panels → a comic page layout engine. “What if?” uses TF-IDF search over all scenes plus a strict prompt. The AI services (artwork, storytelling) are optional extras: everything else runs on our own code and works offline.
+
+Run it on your computer
+bash
+git clone https://github.com/Maryamkiani09/PlotTwist.git && cd PlotTwist
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py                                    # opens http://localhost:8501
-```
-The first start takes a few seconds (it builds the models); after that every click answers in well under a second.
+Deploy your own copy (free)
+Fork or push this repo to GitHub (keep data/processed/ and data/art_cache/).
+On https://share.streamlit.io choose New app, pick the repo, main file app.py, then Deploy.
+(Optional) Settings → Secrets: POLLINATIONS_API_KEY = "..." raises the free AI services' limits. The app works without it.
+Project layout
+app.py              the web app
+plottwist_core.py   all algorithms (graph, scoring, selection, panels, comic layout, search, AI helpers)
+make_art_cache.py   pre-paints comic panels into data/art_cache/ so they appear instantly
+data/processed/     scenes, dialogue and character data
+data/art_cache/     pre-made artwork
+tests/              automated tests  (pip install pytest && pytest -q)
+Credits & notice
 
-## Deploy (free) on Streamlit Community Cloud
-1. Push this folder to a GitHub repository (the `data/processed/` CSVs must be included; raw scripts are not needed and are git-ignored).
-2. Go to <https://share.streamlit.io>, sign in with GitHub and press **New app**.
-3. Choose the repo, branch `main`, **Main file path: `app.py`**, press **Deploy**.
-4. Copy the public `https://<name>.streamlit.app` link into the report.
-5. *(Optional)* **Settings → Secrets**: `POLLINATIONS_API_KEY = "sk_..."` for higher AI rate limits. No key is required.
-
-> The processed CSVs contain script text. Keep the repository **private** (Streamlit Community Cloud supports private repos) or share it only with your instructor.
-
-## Run the tests
-```bash
-pip install pytest
-pytest -q          # 19 tests: algorithms, rule checker, retrieval, and the whole web app (all tabs)
-```
-
-## Project structure
-```
-app.py                 Streamlit user interface (4 tabs)
-make_art_cache.py      one-off script: pre-generates AI artwork into data/art_cache/ (shipped with the app)
-plottwist_core.py      all algorithms (graph, scoring, selection, panels, comic composer, retrieval, LLM/image helpers)
-data/art_cache/        pre-made comic artwork (optional; panels without it use the built-in art)
-data/processed/        Phase-2 dataset: scenes.csv, dialogue_lines.csv, characters.csv, character_edges.csv
-tests/                 automated tests
-F26-2.ipynb            reproducibility notebook (runs every feature headless + the evaluation)
-requirements.txt       dependencies
-```
-
-## Results (49 gold story events, 12 scenes per film)
-| Method | Event recall |
-|---|---|
-| PlotTwist recommended model (in-sample) | 0.694 |
-| Longest scenes (baseline) | 0.633 |
-| PlotTwist recommended model (leave-one-film-out estimate) | 0.612 |
-| PlotTwist Phase-3 model | 0.449 |
-| Evenly spaced / random | 0.265 / 0.254 |
-
-Honest reading: the leave-one-film-out estimate is about level with simply picking the longest scenes. Details, error analysis and the fairness check are in Deliverable 4.
-
-## Credits
-Scripts: Script Slug, DocumentCloud and IMSDb copies, used for a non-commercial university project; film names and characters belong to their owners.
-Optional free services: [Pollinations](https://pollinations.ai) (image + text).
+Built with Streamlit, NetworkX, scikit-learn, Plotly and Pillow. Optional free AI services by Pollinations. PlotTwist is a fan-made, non-commercial project and is not affiliated with the studios or rights holders of these films. Film titles, characters and scripts belong to their respective owners.
